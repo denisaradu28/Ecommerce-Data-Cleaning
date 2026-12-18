@@ -1,0 +1,11 @@
+Step,Column,Issue,Action,Affected Rows
+1,All columns,Duplicate records,Removed exact duplicate rows,1
+2,Order_Date,Inconsistent date formats,Standardized valid dates to YYYY-MM-DD,101
+3,Order_Date,Invalid dates,Converted unparseable dates to missing values,1
+4,Column names,Unnecessary whitespace,Removed leading and trailing whitespace,0
+5,Product,Inconsistent capitalization,Replaced shoes with Shoes,1
+6,Category,Spelling and capitalization inconsistencies,Standardized category names,10
+7,Order_ID,Duplicate orders with conflicting totals,Retained records matching Quantity × Price,2
+8,Quantity,Typographical error,Corrected 4a to 4 and converted to integer,1
+9,Price,Spelling and formatting errors,Converted written numbers and removed currency symbols,2
+10,Price,Invalid numerical values,Converted unrecoverable values to missing values,2
